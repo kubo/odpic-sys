@@ -11,6 +11,17 @@ repository = "https://github.com/kubo/odpic-sys"
 categories = ["database", "external-ffi-bindings"]
 keywords = ["database", "oracle"]
 rust-version = "1.59.0" # This must same with RustTarget passed to bindgen.
+include = [
+    "Cargo.toml",
+    "build.rs",
+    "README.md",
+    "src/**/*.rs",
+    "odpi/embed/dpi.c",
+    "odpi/src/*.c",
+    "odpi/include/dpi.h",
+    "odpi/src/dpiImpl.h",
+    "odpi/src/dpiErrorMessages.h",
+]
 
 [features]
 separate_blocking = []
